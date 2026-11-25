@@ -6,7 +6,7 @@ const progreso = cabecera.querySelector('.progreso-lectura');
 const herramientas = document.querySelector('.herramientas');
 const botonMenu = document.getElementById('abrir-menu');
 const navegacion = document.getElementById('navegacion');
-const cabeceraCompacta = matchMedia('(max-width: 68em)');
+const cabeceraCompacta = matchMedia('(max-width: 52em)');
 
 function mostrarMenu(abierto) {
   navegacion.classList.toggle('menu-abierto', abierto);
@@ -30,7 +30,7 @@ navegacion.addEventListener('click', (evento) => {
 cabeceraCompacta.addEventListener('change', () => mostrarMenu(false));
 
 function ajustarAnclas() {
-  raiz.style.setProperty('--ancla', `${cabecera.offsetHeight + 16}px`);
+  raiz.style.setProperty('--ancla', `${cabecera.offsetHeight + 14}px`);
 }
 
 let activarPanelRegistro = () => {};
@@ -52,7 +52,7 @@ function irAlContenido(destino) {
   prepararDestinoVisible(destino);
   if (location.hash !== ancla) history.pushState(null, '', ancla);
 
-  const foco = destino.querySelector('h2, h3, h4, summary, dt') ?? destino;
+  const foco = destino.querySelector('h2, h3, summary, dt') ?? destino;
   if (foco.tabIndex < 0) foco.tabIndex = -1;
   foco.focus({ preventScroll: true });
   destino.scrollIntoView({ block: 'start' });
@@ -63,13 +63,13 @@ const capitulos = enlaces.map((enlace) => document.getElementById(enlace.hash.sl
 let cuadroPendiente = false;
 
 function marcarCapitulo() {
-  const limite = cabecera.offsetHeight + 68;
+  const limite = cabecera.offsetHeight + 60;
   const recorrido = Math.max(1, raiz.scrollHeight - raiz.clientHeight);
   const proporcion = Math.max(0, Math.min(1, window.scrollY / recorrido));
   let activo = -1;
 
   capitulos.forEach((capitulo, indice) => {
-    if (capitulo.getBoundingClientRect().top <= limite) activo = indice;
+    if (capitulo && capitulo.getBoundingClientRect().top <= limite) activo = indice;
   });
 
   enlaces.forEach((enlace, indice) => {
@@ -95,22 +95,6 @@ const observarAltura = new ResizeObserver(() => {
 });
 observarAltura.observe(cabecera);
 observarAltura.observe(document.getElementById('contenido'));
-
-const reducirMovimiento = matchMedia('(prefers-reduced-motion: reduce)');
-if ('IntersectionObserver' in window && !reducirMovimiento.matches) {
-  const observarEntrada = new IntersectionObserver((entradas) => {
-    for (const { isIntersecting, target } of entradas) {
-      if (!isIntersecting) continue;
-
-      if (!reducirMovimiento.matches) target.classList.add('entrada-editorial');
-      observarEntrada.unobserve(target);
-    }
-  }, { threshold: .15 });
-
-  for (const elemento of document.querySelectorAll('.figura, .ley, .cronologia li, .canal, .nota-glosario, .tarjeta-entorno, .proceso')) {
-    observarEntrada.observe(elemento);
-  }
-}
 
 const busqueda = document.getElementById('busqueda');
 const ajustes = document.getElementById('ajustes');
@@ -220,26 +204,17 @@ const barraTrayectoria = document.querySelector('[data-filtro-trayectoria]');
 if (barraTrayectoria) {
   const botonesEtapa = Array.from(barraTrayectoria.querySelectorAll('[data-etapa]'));
   const hitos = Array.from(document.querySelectorAll('.cronologia li[data-etapa]'));
-  const estadoEtapa = document.getElementById('estado-trayectoria');
 
   barraTrayectoria.addEventListener('click', (evento) => {
     const boton = evento.target.closest('[data-etapa]');
     if (!boton) return;
 
     const etapa = boton.dataset.etapa;
-    let visibles = 0;
     for (const hito of hitos) {
-      const mostrar = etapa === 'todas' || hito.dataset.etapa === etapa;
-      hito.hidden = !mostrar;
-      if (mostrar) visibles += 1;
+      hito.hidden = !(etapa === 'todas' || hito.dataset.etapa === etapa);
     }
     for (const control of botonesEtapa) {
       control.setAttribute('aria-pressed', String(control === boton));
-    }
-    if (estadoEtapa) {
-      estadoEtapa.textContent = etapa === 'todas'
-        ? `Mostrando los ${visibles} hitos registrados.`
-        : `Mostrando ${visibles} hitos en esta etapa.`;
     }
   });
 }
@@ -249,22 +224,16 @@ if (contenedorRegistros) {
   const listaPestanas = contenedorRegistros.querySelector('[role="tablist"]');
   const pestanas = Array.from(contenedorRegistros.querySelectorAll('[role="tab"]'));
   const paneles = Array.from(contenedorRegistros.querySelectorAll('[data-panel]'));
-  const tarjetasResumen = Array.from(contenedorRegistros.querySelectorAll('[data-ir-panel]'));
 
   activarPanelRegistro = (clave) => {
     const verTodo = clave === 'todos';
     for (const panel of paneles) {
-      const mostrar = verTodo || panel.dataset.panel === clave;
-      panel.hidden = !mostrar;
-      panel.classList.toggle('panel-activo', !verTodo && mostrar);
+      panel.hidden = !(verTodo || panel.dataset.panel === clave);
     }
     for (const pestana of pestanas) {
       const activa = pestana.dataset.tab === clave;
       pestana.setAttribute('aria-selected', String(activa));
       pestana.tabIndex = activa ? 0 : -1;
-    }
-    for (const tarjeta of tarjetasResumen) {
-      tarjeta.classList.toggle('activo', tarjeta.dataset.irPanel === clave);
     }
     ajustarAnclas();
   };
@@ -284,13 +253,6 @@ if (contenedorRegistros) {
         : (indice - 1 + pestanas.length) % pestanas.length;
       pestanas[siguiente].focus();
       activarPanelRegistro(pestanas[siguiente].dataset.tab);
-    });
-  }
-  for (const tarjeta of tarjetasResumen) {
-    tarjeta.addEventListener('click', () => {
-      activarPanelRegistro(tarjeta.dataset.irPanel);
-      const destino = paneles.find((p) => p.dataset.panel === tarjeta.dataset.irPanel);
-      if (destino) destino.scrollIntoView({ block: 'nearest' });
     });
   }
 
@@ -316,8 +278,8 @@ if (contenedorRegistros) {
       }
       if (estadoJudicial) {
         estadoJudicial.textContent = rol === 'todos'
-          ? `Mostrando los ${visibles} procesos visibles en la consulta de Rama Judicial.`
-          : `Mostrando ${visibles} procesos en esta calidad procesal.`;
+          ? '4 procesos visibles en consulta de Rama Judicial.'
+          : `${visibles} procesos en esta calidad procesal.`;
       }
     });
   }
