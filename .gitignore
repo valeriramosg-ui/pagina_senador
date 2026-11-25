@@ -1,0 +1,11 @@
+# Documentación de trabajo y salidas locales
+*.odt
+*.docx
+*.pdf
+investigacion-privada/
+.env*
+node_modules/
+test-results/
+playwright-report/
+Thumbs.db
+.DS_Store

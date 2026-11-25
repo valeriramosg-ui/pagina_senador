@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 216">
+  <defs>
+    <pattern id="cuadricula" width="16" height="16" patternUnits="userSpaceOnUse">
+      <path d="M16 0H0v16" fill="none" stroke="#588093" stroke-opacity=".3"/>
+    </pattern>
+  </defs>
+  <path fill="#173a4e" d="M0 0h560v216H0z"/>
+  <path fill="url(#cuadricula)" d="M0 0h560v216H0z"/>
+  <circle cx="251" cy="108" r="88" fill="#203f51" stroke="#72909d"/>
+  <circle cx="251" cy="108" r="77" fill="none" stroke="#72909d" stroke-dasharray="2 8"/>
+  <circle cx="251" cy="108" r="69" fill="#183346" stroke="#d7b376" stroke-width="1.5"/>
+  <path d="M251 49v9m0 100v9m-59-59h9m100 0h9m-100-42 6 6m71 71 6 6m0-83-6 6m-71 71-6 6" stroke="#ecce95" stroke-linecap="round" stroke-width="2"/>
+  <path d="M251 68v40l32 18" fill="none" stroke="#ecce95" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="251" cy="108" r="4" fill="#ecce95"/>
+  <g transform="translate(321 99) rotate(8)">
+    <rect width="103" height="83" rx="3" fill="#f1dbab" stroke="#173a4e" stroke-width="3"/>
+    <path d="M2 23h99M25-5V12m52-17V12" stroke="#173a4e" stroke-width="3" stroke-linecap="round"/>
+    <path d="M19 43h7m15 0h7m15 0h7m15 0h4M19 61h7m15 0h7m15 0h7" stroke="#826236" stroke-width="3" stroke-linecap="round"/>
+    <path d="m78 60 4 4 8-9" fill="none" stroke="#173a4e" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5"/>
+  </g>
+  <path d="M64 108h60m317 0h55" stroke="#d7b376" stroke-dasharray="3 6" stroke-linecap="round"/>
+</svg>
