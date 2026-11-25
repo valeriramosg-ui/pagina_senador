@@ -1,6 +1,6 @@
 # Perfiles de Colombia
 
-**Vida, trayectoria e impacto social** es un proyecto académico de Comunicación. Su primera edición presenta la formación, los cargos públicos, la actividad legislativa y la comunicación digital de Honorio Miguel Henríquez Pinedo. El ODT de trabajo orientó la investigación y el sitio enlaza las fuentes públicas usadas para verificarla y ampliarla.
+**Vida, trayectoria e impacto social** es un proyecto académico de Comunicación y Derecho. Presenta la formación, el núcleo familiar público, los cargos públicos, la actividad legislativa, la comunicación digital, los reconocimientos y los registros públicos consultados sobre Honorio Miguel Henríquez Pinedo. El documento de trabajo orientó la investigación y el sitio enlaza las fuentes públicas usadas para verificarla y ampliarla, omitiendo identificadores personales.
 
 ## Ejecutar en local
 
@@ -21,7 +21,7 @@ El sitio tiene una página estática en HTML5 con capítulos enlazables por su i
 | `index.html` | Portada, capítulos, notas, fuentes y cuadros de diálogo |
 | `css/estilos.css` | Variables visuales, composiciones, temas, foco y diseño adaptable |
 | `js/preferencias.js` | Aplica tema y tamaño guardados antes del primer renderizado |
-| `js/interfaz.js` | Menú, capítulo activo, avance de lectura, entradas al desplazarse, ajustes y visor de fotos |
+| `js/interfaz.js` | Menú, capítulo activo, avance de lectura, filtros, pestañas, ajustes y visor de fotos |
 | `js/buscador.js` | Busca por títulos, temas, instituciones y fechas en el HTML |
 | `assets/imagenes/` | Fotografías WebP con créditos en el sitio |
 | `assets/ilustraciones/` | Marca e ilustraciones SVG originales |

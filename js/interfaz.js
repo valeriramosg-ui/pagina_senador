@@ -33,12 +33,26 @@ function ajustarAnclas() {
   raiz.style.setProperty('--ancla', `${cabecera.offsetHeight + 16}px`);
 }
 
+let activarPanelRegistro = () => {};
+
+function prepararDestinoVisible(destino) {
+  const panel = destino.closest('[data-panel]');
+  if (panel) activarPanelRegistro(panel.dataset.panel);
+
+  let padre = destino.parentElement;
+  while (padre) {
+    if (padre instanceof HTMLDetailsElement) padre.open = true;
+    padre = padre.parentElement;
+  }
+  if (destino instanceof HTMLDetailsElement) destino.open = true;
+}
+
 function irAlContenido(destino) {
   const ancla = `#${destino.id}`;
-  if (destino instanceof HTMLDetailsElement) destino.open = true;
+  prepararDestinoVisible(destino);
   if (location.hash !== ancla) history.pushState(null, '', ancla);
 
-  const foco = destino.querySelector('h2, h3, summary, dt') ?? destino;
+  const foco = destino.querySelector('h2, h3, h4, summary, dt') ?? destino;
   if (foco.tabIndex < 0) foco.tabIndex = -1;
   foco.focus({ preventScroll: true });
   destino.scrollIntoView({ block: 'start' });
@@ -93,7 +107,7 @@ if ('IntersectionObserver' in window && !reducirMovimiento.matches) {
     }
   }, { threshold: .15 });
 
-  for (const elemento of document.querySelectorAll('.figura, .ley, .cronologia li, .canal, .nota-glosario')) {
+  for (const elemento of document.querySelectorAll('.figura, .ley, .cronologia li, .canal, .nota-glosario, .tarjeta-entorno, .proceso')) {
     observarEntrada.observe(elemento);
   }
 }
@@ -202,8 +216,125 @@ for (const enlace of document.querySelectorAll('[data-foto]')) {
   });
 }
 
+const barraTrayectoria = document.querySelector('[data-filtro-trayectoria]');
+if (barraTrayectoria) {
+  const botonesEtapa = Array.from(barraTrayectoria.querySelectorAll('[data-etapa]'));
+  const hitos = Array.from(document.querySelectorAll('.cronologia li[data-etapa]'));
+  const estadoEtapa = document.getElementById('estado-trayectoria');
+
+  barraTrayectoria.addEventListener('click', (evento) => {
+    const boton = evento.target.closest('[data-etapa]');
+    if (!boton) return;
+
+    const etapa = boton.dataset.etapa;
+    let visibles = 0;
+    for (const hito of hitos) {
+      const mostrar = etapa === 'todas' || hito.dataset.etapa === etapa;
+      hito.hidden = !mostrar;
+      if (mostrar) visibles += 1;
+    }
+    for (const control of botonesEtapa) {
+      control.setAttribute('aria-pressed', String(control === boton));
+    }
+    if (estadoEtapa) {
+      estadoEtapa.textContent = etapa === 'todas'
+        ? `Mostrando los ${visibles} hitos registrados.`
+        : `Mostrando ${visibles} hitos en esta etapa.`;
+    }
+  });
+}
+
+const contenedorRegistros = document.querySelector('[data-registros]');
+if (contenedorRegistros) {
+  const listaPestanas = contenedorRegistros.querySelector('[role="tablist"]');
+  const pestanas = Array.from(contenedorRegistros.querySelectorAll('[role="tab"]'));
+  const paneles = Array.from(contenedorRegistros.querySelectorAll('[data-panel]'));
+  const tarjetasResumen = Array.from(contenedorRegistros.querySelectorAll('[data-ir-panel]'));
+
+  activarPanelRegistro = (clave) => {
+    const verTodo = clave === 'todos';
+    for (const panel of paneles) {
+      const mostrar = verTodo || panel.dataset.panel === clave;
+      panel.hidden = !mostrar;
+      panel.classList.toggle('panel-activo', !verTodo && mostrar);
+    }
+    for (const pestana of pestanas) {
+      const activa = pestana.dataset.tab === clave;
+      pestana.setAttribute('aria-selected', String(activa));
+      pestana.tabIndex = activa ? 0 : -1;
+    }
+    for (const tarjeta of tarjetasResumen) {
+      tarjeta.classList.toggle('activo', tarjeta.dataset.irPanel === clave);
+    }
+    ajustarAnclas();
+  };
+
+  for (const pestana of pestanas) {
+    pestana.addEventListener('click', () => activarPanelRegistro(pestana.dataset.tab));
+  }
+  if (listaPestanas) {
+    listaPestanas.addEventListener('keydown', (evento) => {
+      if (evento.key !== 'ArrowRight' && evento.key !== 'ArrowLeft') return;
+      const indice = pestanas.indexOf(document.activeElement);
+      if (indice < 0) return;
+
+      evento.preventDefault();
+      const siguiente = evento.key === 'ArrowRight'
+        ? (indice + 1) % pestanas.length
+        : (indice - 1 + pestanas.length) % pestanas.length;
+      pestanas[siguiente].focus();
+      activarPanelRegistro(pestanas[siguiente].dataset.tab);
+    });
+  }
+  for (const tarjeta of tarjetasResumen) {
+    tarjeta.addEventListener('click', () => {
+      activarPanelRegistro(tarjeta.dataset.irPanel);
+      const destino = paneles.find((p) => p.dataset.panel === tarjeta.dataset.irPanel);
+      if (destino) destino.scrollIntoView({ block: 'nearest' });
+    });
+  }
+
+  const barraJudicial = contenedorRegistros.querySelector('[data-filtro-judicial]');
+  if (barraJudicial) {
+    const botonesRol = Array.from(barraJudicial.querySelectorAll('[data-rol]'));
+    const procesos = Array.from(contenedorRegistros.querySelectorAll('.proceso[data-rol]'));
+    const estadoJudicial = document.getElementById('estado-judicial');
+
+    barraJudicial.addEventListener('click', (evento) => {
+      const boton = evento.target.closest('[data-rol]');
+      if (!boton) return;
+
+      const rol = boton.dataset.rol;
+      let visibles = 0;
+      for (const proceso of procesos) {
+        const mostrar = rol === 'todos' || proceso.dataset.rol === rol;
+        proceso.hidden = !mostrar;
+        if (mostrar) visibles += 1;
+      }
+      for (const control of botonesRol) {
+        control.setAttribute('aria-pressed', String(control === boton));
+      }
+      if (estadoJudicial) {
+        estadoJudicial.textContent = rol === 'todos'
+          ? `Mostrando los ${visibles} procesos visibles en la consulta de Rama Judicial.`
+          : `Mostrando ${visibles} procesos en esta calidad procesal.`;
+      }
+    });
+  }
+
+  const objetivoInicial = location.hash ? document.getElementById(location.hash.slice(1)) : null;
+  const panelInicial = objetivoInicial?.closest('[data-panel]')?.dataset.panel;
+  activarPanelRegistro(panelInicial ?? 'salud');
+  if (objetivoInicial) prepararDestinoVisible(objetivoInicial);
+
+  window.addEventListener('hashchange', () => {
+    const destino = location.hash ? document.getElementById(location.hash.slice(1)) : null;
+    if (destino) prepararDestinoVisible(destino);
+  });
+}
+
 mostrarTamano();
 raiz.classList.add('js');
-herramientas.hidden = false;
+for (const elemento of document.querySelectorAll('.con-js')) elemento.hidden = false;
 ajustarAnclas();
 actualizarNavegacion();
