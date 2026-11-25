@@ -228,7 +228,9 @@ if (contenedorRegistros) {
   activarPanelRegistro = (clave) => {
     const verTodo = clave === 'todos';
     for (const panel of paneles) {
-      panel.hidden = !(verTodo || panel.dataset.panel === clave);
+      const mostrar = verTodo || panel.dataset.panel === clave;
+      panel.hidden = !mostrar;
+      panel.classList.toggle('panel-unico', !verTodo && mostrar);
     }
     for (const pestana of pestanas) {
       const activa = pestana.dataset.tab === clave;

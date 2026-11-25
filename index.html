@@ -14,11 +14,12 @@
 </head>
 <body>
   <a class="salto" href="#contenido">Saltar al contenido</a>
+
   <header class="cabecera">
     <div class="progreso-lectura" aria-hidden="true"></div>
     <div class="contenedor barra">
       <a class="marca" href="#inicio" aria-label="Perfiles de Colombia, inicio">
-        <img src="assets/ilustraciones/marca.svg" alt="" width="36" height="36">
+        <img src="assets/ilustraciones/marca.svg" alt="" width="34" height="34">
         <span>Perfiles <span class="marca-de">de</span> Colombia</span>
       </a>
       <nav id="navegacion" class="navegacion" aria-label="Navegación principal">
@@ -42,478 +43,509 @@
   </header>
 
   <main id="contenido" tabindex="-1">
-    <section class="portada" id="inicio" aria-labelledby="titulo-perfil">
-      <div class="contenedor portada-grid">
-        <div class="portada-texto">
-          <p class="etiqueta">Perfil público · Centro Democrático</p>
-          <h1 id="titulo-perfil">Honorio Miguel Henríquez Pinedo</h1>
-          <p class="portada-bajada">Abogado samario y senador de la República desde 2014. Fue elegido presidente del Senado para el período 2026–2027, dirigiendo debates con impacto en empleo, salud, pensiones y seguridad alimentaria.</p>
-          <dl class="ficha" aria-label="Datos básicos">
-            <div><dt>Nacimiento</dt><dd><time datetime="1971-07-24">24 jul. 1971</time></dd></div>
-            <div><dt>Origen</dt><dd>Santa Marta</dd></div>
-            <div><dt>Senado</dt><dd>Desde 2014</dd></div>
-            <div><dt>Presidencia</dt><dd>2026–2027</dd></div>
-          </dl>
-          <div class="portada-acciones">
-            <a class="boton" href="#registros">Consultar registros</a>
-            <a class="enlace-sutil" href="#fuentes">Ver fuentes</a>
+    <div class="contenedor dossier-layout" id="inicio">
+      <aside class="columna-identidad" aria-label="Ficha del personaje">
+        <div class="tarjeta-identidad">
+          <figure class="retrato-card">
+            <a class="foto-ampliable retrato-marco" href="assets/imagenes/retrato.webp" data-foto>
+              <img src="assets/imagenes/retrato.webp" width="605" height="783" alt="Honorio Henríquez Pinedo en registro audiovisual del Senado de Colombia en 2018" fetchpriority="high">
+              <span class="ampliar"><span aria-hidden="true">+</span><span class="solo-lector">Ampliar fotografía</span></span>
+            </a>
+            <figcaption>Senado de Colombia, 2018 · <a href="#creditos">Créditos</a></figcaption>
+          </figure>
+
+          <div class="identidad-cuerpo">
+            <p class="pildora-oro">Centro Democrático</p>
+            <h1 id="titulo-perfil">Honorio Miguel Henríquez Pinedo</h1>
+            <p class="identidad-rol">Abogado · Presidente del Senado 2026–2027</p>
+
+            <dl class="ficha-lateral" aria-label="Datos básicos">
+              <div><dt>Nacimiento</dt><dd><time datetime="1971-07-24">24 jul. 1971</time></dd></div>
+              <div><dt>Origen</dt><dd>Santa Marta, Magdalena</dd></div>
+              <div><dt>Senador</dt><dd>Desde 2014</dd></div>
+              <div><dt>Comisión</dt><dd>Séptima (Salud y Trabajo)</dd></div>
+            </dl>
+
+            <div class="identidad-acciones">
+              <a class="boton-gloss" href="#registros">Ver registros públicos</a>
+              <a class="boton-secundario" href="#fuentes">Fuentes</a>
+            </div>
           </div>
         </div>
-        <figure class="portada-retrato">
-          <a class="foto-ampliable retrato-marco" href="assets/imagenes/retrato.webp" data-foto>
-            <img src="assets/imagenes/retrato.webp" width="605" height="783" alt="Honorio Henríquez Pinedo en registro audiovisual del Senado de Colombia en 2018" fetchpriority="high">
-            <span class="ampliar"><span aria-hidden="true">+</span><span class="solo-lector">Ampliar fotografía</span></span>
-          </a>
-          <figcaption>Honorio Henríquez, 2018 · <a href="#creditos">Senado de Colombia</a></figcaption>
-        </figure>
-      </div>
-    </section>
+      </aside>
 
-    <section id="biografia" class="capitulo" aria-labelledby="titulo-biografia" data-capitulo>
-      <div class="contenedor">
-        <div class="cabecera-seccion">
-          <h2 id="titulo-biografia">Biografía, familia y reconocimientos</h2>
-        </div>
-        <div class="bio-grid">
-          <div class="bio-columna">
-            <div class="bloque-lista" id="educacion" data-buscar>
+      <div class="columna-contenido">
+        <section class="resumen-portada" aria-labelledby="titulo-perfil">
+          <div class="bento-hero">
+            <div class="hero-copy">
+              <p class="etiqueta">Perfil público · Comunicación y Derecho</p>
+              <p class="hero-lead">Su carrera pasó de secretarías ministeriales y la dirección de la ESAP al Congreso, incidiendo en leyes sobre jornada laboral, seguridad alimentaria, salud y empleo.</p>
+            </div>
+            <div class="hero-metricas" aria-label="Cifras clave">
+              <div class="metrica-gloss metrica-azul">
+                <strong>56 votos</strong>
+                <span>Elección Presidencia del Senado (2026)</span>
+              </div>
+              <div class="metrica-gloss">
+                <strong>36 leyes</strong>
+                <span>Balance atribuido por su partido</span>
+              </div>
+              <div class="metrica-gloss">
+                <strong>~53.700</strong>
+                <span>Seguidores en X (consulta externa)</span>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <section id="biografia" class="capitulo" aria-labelledby="titulo-biografia" data-capitulo>
+          <div class="cabecera-bloque">
+            <h2 id="titulo-biografia">Biografía, familia y reconocimientos</h2>
+          </div>
+
+          <div class="bento-bio">
+            <article class="card-gloss" id="educacion" data-buscar>
               <h3>Formación académica</h3>
-              <dl class="tabla-datos">
+              <dl class="lista-limpia">
                 <div>
-                  <dt>Derecho (1998)</dt>
+                  <dt><span class="ano-tag">1998</span> Derecho</dt>
                   <dd>Universidad de La Sabana. Diplomado en Liderazgo y Gobierno Municipal. <a href="#ref-sabana">U. de La Sabana</a></dd>
                 </div>
                 <div>
-                  <dt>Opinión Pública y Mercadeo Político</dt>
-                  <dd>Especialización en la Pontificia Universidad Javeriana. <a href="#ref-sabana">U. de La Sabana</a></dd>
+                  <dt><span class="ano-tag">Esp.</span> Opinión Pública y Mercadeo Político</dt>
+                  <dd>Pontificia Universidad Javeriana. <a href="#ref-sabana">U. de La Sabana</a></dd>
                 </div>
                 <div>
-                  <dt>Seguridad y Defensa Nacional</dt>
+                  <dt><span class="ano-tag">Altos est.</span> Seguridad y Defensa Nacional</dt>
                   <dd>Escuela Superior de Guerra; seminarios en DD. HH. y DIH. <a href="#ref-congreso-visible">Congreso Visible</a></dd>
                 </div>
               </dl>
-            </div>
-            <figure class="figura figura-compacta">
+            </article>
+
+            <figure class="card-foto" aria-label="Ciudad de origen">
               <a class="foto-ampliable" href="assets/imagenes/santa-marta.webp" data-foto>
                 <img src="assets/imagenes/santa-marta.webp" width="1120" height="840" alt="Vista panorámica de Santa Marta con la ciudad al pie de los cerros" loading="lazy" decoding="async">
+                <span class="foto-overlay">
+                  <strong>Santa Marta, Magdalena</strong>
+                  <span>Lugar de nacimiento · TheWikiPie</span>
+                </span>
                 <span class="ampliar"><span aria-hidden="true">+</span><span class="solo-lector">Ampliar fotografía</span></span>
               </a>
-              <figcaption>Santa Marta, Magdalena · <a href="#creditos">TheWikiPie</a></figcaption>
+              <figcaption class="solo-lector">Santa Marta, Magdalena · <a href="#creditos">TheWikiPie</a></figcaption>
             </figure>
-          </div>
 
-          <div class="bio-columna">
-            <div class="bloque-lista" id="nucleo-familiar" data-buscar>
-              <h3>Núcleo familiar y entorno público</h3>
-              <dl class="tabla-datos">
+            <article class="card-gloss span-2" id="nucleo-familiar" data-buscar>
+              <div class="split-interno">
                 <div>
-                  <dt>Cónyuge</dt>
-                  <dd>Ángela Patricia Guzmán Aun (abogada especialista en DD. HH.). <a href="#ref-wikipedia">Wikipedia</a></dd>
+                  <h3>Núcleo familiar y entorno</h3>
+                  <dl class="lista-limpia">
+                    <div>
+                      <dt>Cónyuge</dt>
+                      <dd>Ángela Patricia Guzmán Aun, abogada especialista en derechos humanos. <a href="#ref-wikipedia">Wikipedia</a></dd>
+                    </div>
+                    <div>
+                      <dt>Hijos</dt>
+                      <dd>Valentina, Sofía y Miguel Henríquez Guzmán. <a href="#ref-wikipedia">Wikipedia</a></dd>
+                    </div>
+                    <div>
+                      <dt>Parientes públicos</dt>
+                      <dd>Hernando Antonio Henríquez (hermano, exdirector regional DPS Magdalena), Miguel Pinedo Vidal (tío, exsenador) y José Luis Pinedo (primo, exrepresentante). <a href="#ref-prensa">La Silla Vacía</a> · <a href="#ref-cuestion">Cuestión Pública</a></dd>
+                    </div>
+                  </dl>
+                  <details class="detalle-pill">
+                    <summary>Contexto en fuentes abiertas</summary>
+                    <p><em>Cuestión Pública</em> reseñó un contrato de prestación de servicios de su cónyuge en 2019 con la Unidad para las Víctimas y la condena de 2012 contra su tío Miguel Pinedo Vidal por parapolítica; la responsabilidad jurídica es individual. <a href="#ref-cuestion">Cuestión Pública</a></p>
+                  </details>
                 </div>
-                <div>
-                  <dt>Hijos</dt>
-                  <dd>Valentina, Sofía y Miguel Henríquez Guzmán. <a href="#ref-wikipedia">Wikipedia</a></dd>
-                </div>
-                <div>
-                  <dt>Parientes en cargos públicos</dt>
-                  <dd>Hermano: Hernando Antonio Henríquez (exdirector regional DPS Magdalena). Tío: Miguel Pinedo Vidal (exsenador). Primo: José Luis Pinedo (exrepresentante). <a href="#ref-prensa">La Silla Vacía</a> · <a href="#ref-cuestion">Cuestión Pública</a></dd>
-                </div>
-              </dl>
-              <details class="nota-desplegable">
-                <summary>Notas de fuentes abiertas sobre el entorno</summary>
-                <p><em>Cuestión Pública</em> reseñó un contrato de prestación de servicios de su cónyuge en 2019 con la Unidad para las Víctimas y la condena de 2012 contra su tío Miguel Pinedo Vidal por parapolítica; la responsabilidad jurídica es individual. <a href="#ref-cuestion">Cuestión Pública</a></p>
-              </details>
-            </div>
 
-            <div class="bloque-lista" id="miscelanea" data-buscar>
-              <h3>Reconocimientos y miscelánea</h3>
-              <dl class="tabla-datos">
-                <div>
-                  <dt>Distinción regional</dt>
-                  <dd>Condecorado por el Cuerpo de Bomberos Voluntarios de Santa Marta por su trayectoria pública y origen samario. <a href="#ref-bomberos">El Informador</a></dd>
+                <div class="subbloque-misc" id="miscelanea" data-buscar>
+                  <h3>Reconocimientos y miscelánea</h3>
+                  <dl class="lista-limpia">
+                    <div>
+                      <dt>Distinción regional</dt>
+                      <dd>Condecorado por el Cuerpo de Bomberos Voluntarios de Santa Marta por su servicio público y raíces samarias. <a href="#ref-bomberos">El Informador</a></dd>
+                    </div>
+                    <div>
+                      <dt>Actos oficiales</dt>
+                      <dd>Desde la Presidencia del Senado ha impuesto la Orden de la Democracia «Simón Bolívar».</dd>
+                    </div>
+                    <div>
+                      <dt>Aficiones y filantropía</dt>
+                      <dd>Sin registros públicos documentados de aficiones privadas o fundaciones personales.</dd>
+                    </div>
+                  </dl>
                 </div>
-                <div>
-                  <dt>Actos protocolarios</dt>
-                  <dd>En la Presidencia del Senado ha impuesto la Orden de la Democracia «Simón Bolívar».</dd>
-                </div>
-                <div>
-                  <dt>Aficiones y filantropía</dt>
-                  <dd>Sin registros públicos documentados de aficiones privadas o fundaciones personales en las fuentes consultadas.</dd>
-                </div>
-              </dl>
-            </div>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <section id="trayectoria" class="capitulo" aria-labelledby="titulo-trayectoria" data-capitulo>
-      <div class="contenedor">
-        <div class="cabecera-seccion cabecera-flex">
-          <h2 id="titulo-trayectoria">Trayectoria pública</h2>
-          <div class="barra-filtros con-js" data-filtro-trayectoria role="group" aria-label="Filtrar trayectoria" hidden>
-            <button class="filtro-btn" type="button" data-etapa="todas" aria-pressed="true">Todo (8)</button>
-            <button class="filtro-btn" type="button" data-etapa="ejecutivo" aria-pressed="false">Ejecutivo (4)</button>
-            <button class="filtro-btn" type="button" data-etapa="congreso" aria-pressed="false">Senado (4)</button>
-          </div>
-        </div>
-        <div class="trayectoria-grid">
-          <figure class="figura figura-lateral">
-            <a class="foto-ampliable" href="assets/imagenes/capitolio.webp" data-foto>
-              <img src="assets/imagenes/capitolio.webp" width="1200" height="800" alt="Fachada del Capitolio Nacional de Colombia en Bogotá" loading="lazy" decoding="async">
-              <span class="ampliar"><span aria-hidden="true">+</span><span class="solo-lector">Ampliar fotografía</span></span>
-            </a>
-            <figcaption>Capitolio Nacional, Bogotá · <a href="#creditos">Photovlader</a></figcaption>
-          </figure>
-          <ol class="cronologia" aria-label="Cargos públicos en orden cronológico">
-            <li id="ministerio-interior" data-etapa="ejecutivo" data-buscar>
-              <span class="fecha">1998–2003</span>
-              <div>
-                <h3>Secretaría general del Ministerio del Interior</h3>
-                <p>Coordinación administrativa de la cartera. <a href="#ref-sigep">SIGEP</a> · <a href="#ref-caracol">Caracol</a></p>
               </div>
-            </li>
-            <li id="interior-justicia" data-etapa="ejecutivo" data-buscar>
-              <span class="fecha">2003–2006</span>
-              <div>
-                <h3>Ministerio del Interior y de Justicia</h3>
-                <p>Secretario general, asesor y viceministro de Justicia encargado (2004–2005). <a href="#ref-sigep">SIGEP</a> · <a href="#ref-caracol">Caracol</a></p>
-              </div>
-            </li>
-            <li id="gobernacion-cordoba" data-etapa="ejecutivo" data-buscar>
-              <span class="fecha">2006</span>
-              <div>
+            </article>
+          </div>
+        </section>
+
+        <section id="trayectoria" class="capitulo" aria-labelledby="titulo-trayectoria" data-capitulo>
+          <div class="cabecera-bloque cabecera-flex">
+            <h2 id="titulo-trayectoria">Trayectoria pública</h2>
+            <div class="barra-pildoras con-js" data-filtro-trayectoria role="group" aria-label="Filtrar trayectoria" hidden>
+              <button class="pildora-btn" type="button" data-etapa="todas" aria-pressed="true">Todo (8)</button>
+              <button class="pildora-btn" type="button" data-etapa="ejecutivo" aria-pressed="false">Ejecutivo (4)</button>
+              <button class="pildora-btn" type="button" data-etapa="congreso" aria-pressed="false">Senado (4)</button>
+            </div>
+          </div>
+
+          <div class="card-gloss card-trayectoria">
+            <figure class="banner-capitolio">
+              <a class="foto-ampliable" href="assets/imagenes/capitolio.webp" data-foto>
+                <img src="assets/imagenes/capitolio.webp" width="1200" height="800" alt="Fachada del Capitolio Nacional de Colombia en Bogotá" loading="lazy" decoding="async">
+                <span class="foto-overlay">
+                  <strong>Capitolio Nacional, Bogotá</strong>
+                  <span>Congreso de la República · Photovlader</span>
+                </span>
+                <span class="ampliar"><span aria-hidden="true">+</span><span class="solo-lector">Ampliar fotografía</span></span>
+              </a>
+              <figcaption class="solo-lector">Capitolio Nacional, Bogotá · <a href="#creditos">Photovlader</a></figcaption>
+            </figure>
+
+            <ol class="cronologia-grid" aria-label="Cargos públicos en orden cronológico">
+              <li id="ministerio-interior" data-etapa="ejecutivo" data-buscar>
+                <span class="fecha">1998–2003</span>
+                <h3>Secretaría general · MinInterior</h3>
+                <p>Coordinación administrativa del Ministerio del Interior. <a href="#ref-sigep">SIGEP</a> · <a href="#ref-caracol">Caracol</a></p>
+              </li>
+              <li id="interior-justicia" data-etapa="ejecutivo" data-buscar>
+                <span class="fecha">2003–2006</span>
+                <h3>MinInterior y de Justicia</h3>
+                <p>Secretario general, asesor y viceministro de Justicia (e) entre 2004 y 2005. <a href="#ref-sigep">SIGEP</a> · <a href="#ref-caracol">Caracol</a></p>
+              </li>
+              <li id="gobernacion-cordoba" data-etapa="ejecutivo" data-buscar>
+                <span class="fecha">2006</span>
                 <h3>Gobernación de Córdoba (e)</h3>
-                <p>Ejerció temporalmente como gobernador encargado del departamento. <a href="#ref-sabana">U. de La Sabana</a></p>
-              </div>
-            </li>
-            <li id="esap" data-etapa="ejecutivo" data-buscar>
-              <span class="fecha">2006–2012</span>
-              <div>
+                <p>Ejerció temporalmente como gobernador encargado. <a href="#ref-sabana">U. de La Sabana</a></p>
+              </li>
+              <li id="esap" data-etapa="ejecutivo" data-buscar>
+                <span class="fecha">2006–2012</span>
                 <h3>Dirección nacional de la ESAP</h3>
                 <p>Dirigió la Escuela Superior de Administración Pública. <a href="#ref-prensa">La Silla Vacía</a></p>
-              </div>
-            </li>
-            <li id="ingreso-senado" data-etapa="congreso" data-buscar>
-              <span class="fecha">2014</span>
-              <div>
-                <h3>Ingreso al Senado de la República</h3>
-                <p>Elegido por el Centro Democrático; presidió y vicepresidió la Comisión Séptima (salud y trabajo). <a href="#ref-perfil-senado">Senado</a></p>
-              </div>
-            </li>
-            <li id="primera-vicepresidencia" data-etapa="congreso" data-buscar>
-              <span class="fecha">2019–2020</span>
-              <div>
-                <h3>Primera Vicepresidencia del Senado</h3>
-                <p>Integró la mesa directiva presidida por Lidio García Turbay. <a href="#ref-mesa-2019">Informe Senado</a></p>
-              </div>
-            </li>
-            <li id="vicepresidencia" data-etapa="congreso" data-buscar>
-              <span class="fecha">2022–2023</span>
-              <div>
-                <h3>Segunda Vicepresidencia del Senado</h3>
-                <p>Integró la mesa directiva de la corporación en esa legislatura. <a href="#ref-mesa-2022">Senado</a></p>
-              </div>
-            </li>
-            <li id="presidencia" data-etapa="congreso" data-buscar>
-              <span class="fecha">20 jul. 2026</span>
-              <div>
-                <h3>Presidencia del Senado (2026–2027)</h3>
-                <p>Elegido por la plenaria con 56 votos para conducir las sesiones y debates. <a href="#ref-eleccion">Senado</a></p>
-              </div>
-            </li>
-          </ol>
-        </div>
-      </div>
-    </section>
-
-    <section id="legislacion" class="capitulo" aria-labelledby="titulo-legislacion" data-capitulo>
-      <div class="contenedor">
-        <div class="cabecera-seccion">
-          <h2 id="titulo-legislacion">Actividad legislativa y aportes</h2>
-        </div>
-
-        <div class="leyes-grid">
-          <article class="ley-card" id="jornada-laboral" data-buscar>
-            <img src="assets/ilustraciones/jornada.svg" width="560" height="216" alt="" loading="lazy" decoding="async">
-            <div class="ley-cuerpo">
-              <p class="etiqueta">Ley 2101 de 2021 · Coautor</p>
-              <h3>Reducción de la jornada laboral</h3>
-              <p>Dispuso el paso gradual de 48 a 42 horas semanales sin reducción salarial. <a href="#ref-jornada">Expediente Cámara</a> · <a href="#ref-ley-2101">Texto de la ley</a></p>
-            </div>
-          </article>
-          <article class="ley-card" id="seguridad-alimentaria" data-buscar>
-            <img src="assets/ilustraciones/alimentos.svg" width="560" height="216" alt="" loading="lazy" decoding="async">
-            <div class="ley-cuerpo">
-              <p class="etiqueta">Ley 1990 de 2019 · Coautor y ponente</p>
-              <h3>Pérdida y desperdicio de alimentos</h3>
-              <p>Creó la política pública contra el desperdicio de alimentos en Colombia. <a href="#ref-alimentos">Expediente Cámara</a> · <a href="#ref-gaceta">Gaceta 1107/2022</a></p>
-            </div>
-          </article>
-        </div>
-
-        <div class="agenda-split">
-          <div class="acordeon">
-            <details id="salud" data-buscar>
-              <summary>Salud y enfermedades huérfanas</summary>
-              <p>Radicó con su bancada en 2023 una iniciativa para fortalecer el sistema de salud y fue coautor de un proyecto sobre enfermedades huérfanas (archivado en Cámara). <a href="#ref-radicacion">Radicación 2023</a> · <a href="#ref-enfermedades">Ficha Cámara</a></p>
-            </details>
-            <details id="empleo" data-buscar>
-              <summary>Empleo juvenil (proyecto 099/2026) y plataformas digitales</summary>
-              <p>Coautor del proyecto 099 de 2026 sobre contrato de práctica laboral para jóvenes sin experiencia (radicado el 28/07/2026, pendiente de ponencia de primer debate en consulta) y de iniciativa de 2023 sobre plataformas digitales. <a href="#ref-jovenes">Proyecto 099/2026</a> · <a href="#ref-radicacion">Radicación 2023</a></p>
-            </details>
-            <details id="pensiones" data-buscar>
-              <summary>Pensiones, protección social y desarrollo del Caribe</summary>
-              <p>Defensa del ahorro pensional, seguridad social para trabajadores digitales e infraestructura y educación para el Magdalena y el Caribe. <a href="#ref-web-oficial">Sitio oficial</a></p>
-            </details>
+              </li>
+              <li id="ingreso-senado" data-etapa="congreso" data-buscar>
+                <span class="fecha">2014</span>
+                <h3>Ingreso al Senado</h3>
+                <p>Elegido por Centro Democrático; presidió y vicepresidió la Comisión Séptima. <a href="#ref-perfil-senado">Senado</a></p>
+              </li>
+              <li id="primera-vicepresidencia" data-etapa="congreso" data-buscar>
+                <span class="fecha">2019–2020</span>
+                <h3>Primera Vicepresidencia</h3>
+                <p>Integró la mesa directiva presidida por Lidio García Turbay. <a href="#ref-mesa-2019">Senado</a></p>
+              </li>
+              <li id="vicepresidencia" data-etapa="congreso" data-buscar>
+                <span class="fecha">2022–2023</span>
+                <h3>Segunda Vicepresidencia</h3>
+                <p>Integró la mesa directiva del Senado en esa legislatura. <a href="#ref-mesa-2022">Senado</a></p>
+              </li>
+              <li class="hito-destacado" id="presidencia" data-etapa="congreso" data-buscar>
+                <span class="fecha">20 jul. 2026</span>
+                <h3>Presidencia del Senado</h3>
+                <p>Elegido con 56 votos para la legislatura 2026–2027. <a href="#ref-eleccion">Senado</a></p>
+              </li>
+            </ol>
           </div>
-          <aside class="cifra-destacada" id="atribucion-leyes" data-buscar>
-            <p class="etiqueta">Balance de partido</p>
-            <h3>36 leyes</h3>
-            <p>Cifra atribuida por el Centro Democrático sumando autorías, coautorías y ponencias. <a href="#ref-partido">Centro Democrático</a></p>
-          </aside>
-        </div>
-      </div>
-    </section>
+        </section>
 
-    <section id="redes" class="capitulo" aria-labelledby="titulo-redes" data-capitulo>
-      <div class="contenedor">
-        <div class="cabecera-seccion">
-          <h2 id="titulo-redes">Redes sociales y comunicación digital</h2>
-        </div>
-
-        <div class="canales-grid">
-          <article class="canal-card" id="analisis-x" data-buscar>
-            <div class="canal-top">
-              <span class="canal-icono" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M4 4h4l12 16h-4L4 4Zm15 0-6.2 7.3M5 20l6.2-7.3"/></svg></span>
-              <h3>X <span>@honohenriquez</span></h3>
-            </div>
-            <p class="canal-cifra">~53.700 seguidores · +27.000 publicaciones <small>(consulta externa)</small></p>
-            <p>Canal principal: difunde balances legislativos, debates, postura frente al Gobierno, seguridad, economía y sistema penitenciario.</p>
-            <a class="enlace-externo" href="https://x.com/honohenriquez">Abrir en X</a>
-          </article>
-          <article class="canal-card" id="sitio-oficial" data-buscar>
-            <div class="canal-top">
-              <span class="canal-icono" aria-hidden="true"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3a15 15 0 0 1 0 18m0-18a15 15 0 0 0 0 18"/></svg></span>
-              <h3>Sitio web oficial</h3>
-            </div>
-            <p>Espacio institucional con biografía, funciones y propuestas; sin métricas de tráfico no acredita alcance por sí solo.</p>
-            <a class="enlace-externo" href="https://honoriohenriquez.com/">honoriohenriquez.com</a>
-          </article>
-          <article class="canal-card" id="facebook" data-buscar>
-            <div class="canal-top">
-              <span class="canal-icono" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M14 21v-8h3l.5-3H14V8c0-1.5.6-2 2-2h1.5V3.5c-.6-.2-1.4-.3-2.2-.3C12.5 3.2 11 5 11 8v2H8v3h3v8"/></svg></span>
-              <h3>Facebook</h3>
-            </div>
-            <p>Difusión de boletines, transmisiones y agenda regional en el Magdalena.</p>
-            <a class="enlace-externo" href="https://www.facebook.com/HonorioMiguelHenriquezP/">Abrir página</a>
-          </article>
-          <article class="canal-card" id="instagram" data-buscar>
-            <div class="canal-top">
-              <span class="canal-icono" aria-hidden="true"><svg viewBox="0 0 24 24"><rect x="3.5" y="3.5" width="17" height="17" rx="5"/><circle cx="12" cy="12" r="3.5"/><path d="M16.8 7.4h.1"/></svg></span>
-              <h3>Instagram</h3>
-            </div>
-            <p>Registro fotográfico de sesiones en el Senado y recorridos territoriales.</p>
-            <a class="enlace-externo" href="https://www.instagram.com/honoriohenriquez/">@honoriohenriquez</a>
-          </article>
-        </div>
-
-        <div class="prioridades" id="prioridades" data-buscar>
-          <div>
-            <p class="etiqueta">Agenda 2026–2030 en su web</p>
-            <h3>Cinco prioridades declaradas</h3>
+        <section id="legislacion" class="capitulo" aria-labelledby="titulo-legislacion" data-capitulo>
+          <div class="cabecera-bloque">
+            <h2 id="titulo-legislacion">Actividad legislativa y aportes</h2>
           </div>
-          <ol>
-            <li>Salud digna y de calidad</li>
-            <li>Protección del ahorro pensional</li>
-            <li>Trabajo digno en la economía digital</li>
-            <li>Seguridad alimentaria</li>
-            <li>Desarrollo de la Costa Caribe</li>
-          </ol>
-        </div>
-      </div>
-    </section>
 
-    <section id="registros" class="capitulo" aria-labelledby="titulo-registros" data-capitulo data-registros>
-      <div class="contenedor">
-        <div class="cabecera-seccion cabecera-flex">
-          <div>
-            <h2 id="titulo-registros">Registros públicos y situación jurídica</h2>
-            <p class="subtitulo-corte">Consultas al <time datetime="2026-11-24">24 de noviembre de 2026</time> y fuentes abiertas. Se omiten cédula, IP y recibos por protección de datos.</p>
-          </div>
-        </div>
-
-        <div class="barra-filtros con-js" role="tablist" aria-label="Categorías de registros" hidden>
-          <button class="filtro-btn" type="button" role="tab" id="tab-salud" data-tab="salud" aria-selected="true" aria-controls="sistema-salud">Salud</button>
-          <button class="filtro-btn" type="button" role="tab" id="tab-bienes" data-tab="bienes" aria-selected="false" aria-controls="bienes-patrimonio">Bienes y rentas</button>
-          <button class="filtro-btn" type="button" role="tab" id="tab-transito" data-tab="transito" aria-selected="false" aria-controls="transito">Tránsito</button>
-          <button class="filtro-btn" type="button" role="tab" id="tab-antecedentes" data-tab="antecedentes" aria-selected="false" aria-controls="antecedentes">Antecedentes</button>
-          <button class="filtro-btn" type="button" role="tab" id="tab-judiciales" data-tab="judiciales" aria-selected="false" aria-controls="procesos-judiciales">Procesos judiciales (4)</button>
-          <button class="filtro-btn" type="button" role="tab" id="tab-todos" data-tab="todos" aria-selected="false">Ver todo</button>
-        </div>
-
-        <div class="panel-registro" id="sistema-salud" data-panel="salud" data-buscar>
-          <h3>Sistema de salud y clasificación socioeconómica</h3>
-          <dl class="tabla-datos tabla-ancha">
-            <div><dt>Afiliación (ADRES)</dt><dd><strong>EPS Sanitas S.A.S.</strong> · Régimen contributivo · Cotizante <strong>activo</strong> desde el 22 de octubre de 1998. <a href="#ref-adres">ADRES</a></dd></div>
-            <div><dt>Sisbén / RUI</dt><dd>Grupo <strong>D21 — No pobre, no vulnerable</strong> (Santa Marta, Magdalena; fuente RSH). <a href="#ref-sisben">Sisbén / RUI</a></dd></div>
-            <div><dt>Estado de salud</dt><dd>Sin comunicados ni reportes médicos públicos sobre condiciones clínicas personales.</dd></div>
-          </dl>
-        </div>
-
-        <div class="panel-registro" id="bienes-patrimonio" data-panel="bienes" data-buscar>
-          <h3>Bienes, rentas y actividades comerciales</h3>
-          <dl class="tabla-datos tabla-ancha">
-            <div><dt>Bienes inmuebles (SNR)</dt><dd>La consulta de índices de oficinas de registro (24/11/2026) no arrojó matrículas inmobiliarias bajo su documento. <a href="#ref-snr">SNR</a></dd></div>
-            <div><dt>Ley 2013 de 2019</dt><dd>Obligado a reportar bienes, rentas y conflictos de interés en Función Pública. <em>Cuestión Pública</em> reseñó ingresos anuales cercanos a $452 millones como congresista y una compraventa de apartamento en Santa Marta (2010–2011). <a href="#ref-ley-2013">Función Pública</a> · <a href="#ref-cuestion">Cuestión Pública</a></dd></div>
-            <div><dt>Empresas y vehículos</dt><dd>Sin sociedades comerciales ni vehículos reportados en las fuentes consultadas (verificación directa en RUES y RUNT).</dd></div>
-          </dl>
-        </div>
-
-        <div class="panel-registro" id="transito" data-panel="transito" data-buscar>
-          <h3>Licencias de tránsito y multas</h3>
-          <dl class="tabla-datos tabla-ancha">
-            <div><dt>Estado de cuenta (SIMIT)</dt><dd>Registra <strong>1 curso de educación vial</strong> en estado <strong>Aplicado</strong> (16/01/2017, CIA Santa Marta S.A.S., comparendo Secretaría del Atlántico), con certificado. <a href="#ref-simit">SIMIT</a></dd></div>
-            <div><dt>Licencia y multas vigentes</dt><dd>La captura consultada solo muestra el historial del curso aplicado; categorías de licencia y vigencia se verifican en el RUNT.</dd></div>
-          </dl>
-        </div>
-
-        <div class="panel-registro" id="antecedentes" data-panel="antecedentes" data-buscar>
-          <h3>Antecedentes y entes de control</h3>
-          <dl class="tabla-datos tabla-ancha">
-            <div><dt>Disciplinarios, fiscales y penales</dt><dd>En fuentes abiertas no constan condenas penales, pliegos disciplinarios activos en Procuraduría ni fallos fiscales en Contraloría en su contra. La expedición de certificados individuales requiere validación directa en cada portal. <a href="#ref-congreso-visible">Congreso Visible</a></dd></div>
-            <div><dt>Citación en Corte Suprema (2024)</dt><dd>Citado en julio de 2024 como <strong>testigo</strong> (junto con otros seis congresistas, a petición de la defensa de Iván Name) en el caso UNGRD; no corresponde a imputación en su contra. <a href="#ref-ungrd">La Silla Vacía</a></dd></div>
-          </dl>
-        </div>
-
-        <div class="panel-registro" id="procesos-judiciales" data-panel="judiciales" data-buscar>
-          <div class="cabecera-panel">
-            <h3>Procesos judiciales (Rama Judicial)</h3>
-            <div class="barra-filtros con-js" data-filtro-judicial role="group" aria-label="Filtrar procesos por rol" hidden>
-              <button class="filtro-btn" type="button" data-rol="todos" aria-pressed="true">Todos (4)</button>
-              <button class="filtro-btn" type="button" data-rol="demandado" aria-pressed="false">Demandado (2)</button>
-              <button class="filtro-btn" type="button" data-rol="accionante" aria-pressed="false">Accionante (2)</button>
-            </div>
-          </div>
-          <p id="estado-judicial" class="estado-filtro con-js" role="status" hidden>4 procesos visibles en consulta de Rama Judicial.</p>
-
-          <div class="lista-procesos">
-            <article class="proceso" data-rol="demandado">
-              <div class="proceso-cabecera">
-                <span class="radicado">25000233600020140014600</span>
-                <span class="insignia">Demandado</span>
+          <div class="leyes-bento">
+            <article class="card-gloss ley-visual" id="jornada-laboral" data-buscar>
+              <img src="assets/ilustraciones/jornada.svg" width="560" height="216" alt="" loading="lazy" decoding="async">
+              <div class="ley-cuerpo">
+                <p class="etiqueta">Ley 2101 de 2021 · Coautor</p>
+                <h3>Reducción de la jornada laboral</h3>
+                <p>Redujo gradualmente la jornada ordinaria de 48 a 42 horas semanales sin disminuir salarios. <a href="#ref-jornada">Expediente</a> · <a href="#ref-ley-2101">Texto de ley</a></p>
               </div>
-              <p class="proceso-resumen"><strong>ESAP vs. Honorio Miguel Henríquez Pinedo</strong> · Tribunal Administrativo de Cundinamarca, Sección Tercera · 07/02/2014 (últ. act. 23/02/2015).</p>
-              <details>
-                <summary>Detalle del expediente</summary>
-                <p>Acción de repetición reseñada por <em>Cuestión Pública</em> tras una condena contra la ESAP (~$355 millones) por la nulidad de una resolución que aceptó la renuncia de Danitza Amaya Gacha durante su dirección (2006–2012). <a href="#ref-cuestion">Cuestión Pública</a></p>
-              </details>
             </article>
 
-            <article class="proceso" data-rol="accionante">
-              <div class="proceso-cabecera">
-                <span class="radicado">47001408800620240008300</span>
-                <span class="insignia insignia-accionante">Accionante</span>
+            <article class="card-gloss ley-visual" id="seguridad-alimentaria" data-buscar>
+              <img src="assets/ilustraciones/alimentos.svg" width="560" height="216" alt="" loading="lazy" decoding="async">
+              <div class="ley-cuerpo">
+                <p class="etiqueta">Ley 1990 de 2019 · Coautor y ponente</p>
+                <h3>Pérdida y desperdicio de alimentos</h3>
+                <p>Creó la política pública contra el desperdicio en la cadena alimentaria. <a href="#ref-alimentos">Expediente</a> · <a href="#ref-gaceta">Gaceta 1107/2022</a></p>
               </div>
-              <p class="proceso-resumen"><strong>Honorio Miguel Henríquez Pinedo vs. Carlos Eduardo Caicedo Omar</strong> · Juzgado 006 Penal Municipal Control de Garantías, Santa Marta · 18/03/2024 (últ. act. 16/06/2025).</p>
-              <details>
-                <summary>Detalle del expediente</summary>
-                <p>Actuación promovida por Henríquez en calidad de demandante/accionante ante juzgado penal municipal de garantías en Santa Marta.</p>
-              </details>
             </article>
 
-            <article class="proceso" data-rol="accionante">
-              <div class="proceso-cabecera">
-                <span class="radicado">47001408800620240008301</span>
-                <span class="insignia insignia-accionante">Accionante</span>
+            <div class="card-gloss">
+              <h3>Iniciativas y debates temáticos</h3>
+              <div class="acordeon">
+                <details id="salud" data-buscar>
+                  <summary>Salud y enfermedades huérfanas</summary>
+                  <p>Iniciativa de bancada en 2023 para fortalecer el sistema de salud y coautoría de proyecto sobre enfermedades huérfanas (archivado en Cámara). <a href="#ref-radicacion">Radicación 2023</a> · <a href="#ref-enfermedades">Ficha</a></p>
+                </details>
+                <details id="empleo" data-buscar>
+                  <summary>Empleo juvenil (099/2026) y plataformas</summary>
+                  <p>Coautor del proyecto 099 de 2026 de práctica laboral para jóvenes sin experiencia (radicado el 28/07/2026) e iniciativa de 2023 sobre plataformas digitales. <a href="#ref-jovenes">Proyecto 099</a> · <a href="#ref-radicacion">2023</a></p>
+                </details>
+                <details id="pensiones" data-buscar>
+                  <summary>Pensiones y desarrollo del Caribe</summary>
+                  <p>Defensa del ahorro pensional, seguridad social digital e infraestructura y educación para el Magdalena y el Caribe. <a href="#ref-web-oficial">Sitio oficial</a></p>
+                </details>
               </div>
-              <p class="proceso-resumen"><strong>Honorio Miguel Henríquez Pinedo vs. Carlos Eduardo Caicedo Omar</strong> · Despacho 002 Juzgado Penal del Circuito de Conocimiento, Santa Marta · 12/04/2024 (últ. act. 03/07/2024).</p>
-              <details>
-                <summary>Detalle del expediente</summary>
-                <p>Actuación en instancia penal de conocimiento en Santa Marta entre las mismas partes.</p>
-              </details>
+            </div>
+
+            <aside class="card-navy" id="atribucion-leyes" data-buscar>
+              <p class="pildora-oro">Balance atribuido</p>
+              <h3>36 leyes</h3>
+              <p>Cifra publicada por el Centro Democrático sumando autorías, coautorías y ponencias en su paso por el Senado. <a href="#ref-partido">Balance del partido</a></p>
+            </aside>
+          </div>
+        </section>
+
+        <section id="redes" class="capitulo" aria-labelledby="titulo-redes" data-capitulo>
+          <div class="cabecera-bloque">
+            <h2 id="titulo-redes">Redes sociales y agenda digital</h2>
+          </div>
+
+          <div class="redes-bento">
+            <article class="card-navy canal-x" id="analisis-x" data-buscar>
+              <div class="canal-top">
+                <span class="canal-icono icono-oro" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M4 4h4l12 16h-4L4 4Zm15 0-6.2 7.3M5 20l6.2-7.3"/></svg></span>
+                <div>
+                  <h3>X (antes Twitter)</h3>
+                  <p class="canal-handle">@honohenriquez</p>
+                </div>
+              </div>
+              <div class="x-stats">
+                <div><strong>~53.700</strong><span>Seguidores</span></div>
+                <div><strong>+27.000</strong><span>Publicaciones</span></div>
+              </div>
+              <p>Red principal de difusión política: balances legislativos, debates del Congreso, seguridad, economía, sistema penitenciario y críticas al Gobierno. Cifras de consulta externa del documento de trabajo.</p>
+              <a class="enlace-oro" href="https://x.com/honohenriquez">Visitar perfil en X →</a>
             </article>
 
-            <article class="proceso" data-rol="demandado">
-              <div class="proceso-cabecera">
-                <span class="radicado">76001233300020260061200</span>
-                <span class="insignia">Demandado</span>
+            <div class="canales-apoyo">
+              <article class="card-gloss canal-mini" id="sitio-oficial" data-buscar>
+                <div class="canal-top">
+                  <span class="canal-icono" aria-hidden="true"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3a15 15 0 0 1 0 18m0-18a15 15 0 0 0 0 18"/></svg></span>
+                  <h3>Sitio oficial</h3>
+                </div>
+                <p>Reúne biografía y propuestas en formato institucional; por sí solo no mide audiencia sin tráfico. <a href="https://honoriohenriquez.com/">honoriohenriquez.com</a></p>
+              </article>
+
+              <article class="card-gloss canal-mini" id="facebook" data-buscar>
+                <div class="canal-top">
+                  <span class="canal-icono" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M14 21v-8h3l.5-3H14V8c0-1.5.6-2 2-2h1.5V3.5c-.6-.2-1.4-.3-2.2-.3C12.5 3.2 11 5 11 8v2H8v3h3v8"/></svg></span>
+                  <h3>Facebook</h3>
+                </div>
+                <p>Difusión de boletines, transmisiones y agenda en el Magdalena. <a href="https://www.facebook.com/HonorioMiguelHenriquezP/">Abrir página</a></p>
+              </article>
+
+              <article class="card-gloss canal-mini" id="instagram" data-buscar>
+                <div class="canal-top">
+                  <span class="canal-icono" aria-hidden="true"><svg viewBox="0 0 24 24"><rect x="3.5" y="3.5" width="17" height="17" rx="5"/><circle cx="12" cy="12" r="3.5"/><path d="M16.8 7.4h.1"/></svg></span>
+                  <h3>Instagram</h3>
+                </div>
+                <p>Registro visual de sesiones en el Senado y recorridos regionales. <a href="https://www.instagram.com/honoriohenriquez/">@honoriohenriquez</a></p>
+              </article>
+            </div>
+
+            <article class="card-gloss span-2" id="prioridades" data-buscar>
+              <div class="prioridades-wrap">
+                <div>
+                  <p class="etiqueta">Agenda 2026–2030 en su web</p>
+                  <h3>Cinco prioridades declaradas</h3>
+                </div>
+                <ol class="agenda-pills">
+                  <li>Salud digna y de calidad</li>
+                  <li>Protección del ahorro pensional</li>
+                  <li>Trabajo digno en la economía digital</li>
+                  <li>Seguridad alimentaria</li>
+                  <li>Desarrollo de la Costa Caribe</li>
+                </ol>
               </div>
-              <p class="proceso-resumen"><strong>Andrés Felipe Belalcázar Tenorio vs. Honorio Henríquez y otros</strong> · Tribunal Administrativo de Cali · 31/07/2026 (últ. act. 23/10/2026).</p>
-              <details>
-                <summary>Detalle del expediente</summary>
-                <p>Demanda ante la jurisdicción contencioso-administrativa contra Nicolás Barguil, Honorio Henríquez, Abelardo de la Espriella y Gustavo Petro, con intervención de Defensoría y Procuraduría.</p>
-              </details>
             </article>
           </div>
-          <p class="nota-alcance">Fuente: <a href="#ref-rama">Rama Judicial</a>. En el corte superior de la consulta aparece parcialmente el cierre de un registro previo sin radicado visible. Figurar en un proceso describe calidad procesal, no condena.</p>
-        </div>
-      </div>
-    </section>
+        </section>
 
-    <section id="fuentes" class="capitulo" aria-labelledby="titulo-fuentes" data-capitulo>
-      <div class="contenedor">
-        <div class="cabecera-seccion">
-          <h2 id="titulo-fuentes">Fuentes</h2>
-          <p class="subtitulo-corte">Proyecto académico independiente de Comunicación y Derecho (sin afiliación institucional ni partidista). Corte al <time datetime="2026-11-25">25 de noviembre de 2026</time>.</p>
-        </div>
-        <div class="fuentes-columnas">
-          <div class="grupo-fuentes" id="fuentes-institucionales" data-buscar>
-            <h3>Instituciones y registros</h3>
-            <ul>
-              <li id="ref-eleccion"><a href="https://www.senado.gov.co/index.php/el-senado/noticias/7473-nueva-mesa">Mesa Directiva del Senado 2026–2027</a><span>Senado · 20 jul. 2026</span></li>
-              <li id="ref-perfil-senado"><a href="https://www.senado.gov.co/index.php/component/content/article/19-presidencia-del-senado/7475-quien-es-honorio-henriquez-el-nuevo-presidente-del-congreso">Perfil del presidente electo</a><span>Senado · 21 jul. 2026</span></li>
-              <li id="ref-mesa-2022"><a href="https://www.senado.gov.co/index.php/el-senado/noticias/3884-elegida-nueva-mesa-directiva-del-senado-de-la-republica-2">Mesa directiva 2022–2023</a><span>Senado · jul. 2022</span></li>
-              <li id="ref-mesa-2019"><a href="https://www.senado.gov.co/index.php/documentos/categoria-transparencia/rendicion-de-cuentas/informes-rendicion-de-cuentas-historico/informes-rendicion-de-cuentas/4272-informe-de-gestion-presidencia-2019-2020/file">Informe de gestión 2019–2020 (PDF)</a><span>Senado</span></li>
-              <li id="ref-sigep"><a href="https://www.funcionpublica.gov.co/dafpIndexerBHV/hvSigep/detallarHV/S21902-0925-4">Directorio SIGEP</a><span>Función Pública</span></li>
-              <li id="ref-ley-2013"><a href="https://www.funcionpublica.gov.co/fdci/">Integridad Pública (Ley 2013)</a><span>Función Pública</span></li>
-              <li id="ref-adres"><a href="https://www.adres.gov.co/">BDUA (consulta 24/11/2026)</a><span>ADRES</span></li>
-              <li id="ref-sisben"><a href="https://www.sisben.gov.co/">Sisbén / RUI (consulta 24/11/2026)</a><span>DNP</span></li>
-              <li id="ref-snr"><a href="https://www.supernotariado.gov.co/">Índices de registro (24/11/2026)</a><span>Supernotariado</span></li>
-              <li id="ref-simit"><a href="https://www.fcm.org.co/simit/">Estado de cuenta SIMIT</a><span>Fed. Col. de Municipios</span></li>
-              <li id="ref-rama"><a href="https://consultaprocesos.ramajudicial.gov.co/">Consulta de Procesos</a><span>Rama Judicial</span></li>
-            </ul>
-          </div>
-
-          <div class="grupo-fuentes" id="fuentes-leyes" data-buscar>
-            <h3>Expedientes legislativos</h3>
-            <ul>
-              <li id="ref-jornada"><a href="https://www.camara.gov.co/jornada-laboral-2521/">Jornada laboral (212/2019 S)</a><span>Cámara de Representantes</span></li>
-              <li id="ref-ley-2101"><a href="https://dapre.presidencia.gov.co/normativa/normativa/LEY%202101%20DEL%2015%20DE%20JULIO%20DE%202021.pdf">Ley 2101 de 2021 (PDF)</a><span>Dapre · 15 jul. 2021</span></li>
-              <li id="ref-alimentos"><a href="https://www.camara.gov.co/perdida-y-desperdicio-de-alimentos-3482/">Desperdicio de alimentos (Ley 1990)</a><span>Cámara de Representantes</span></li>
-              <li id="ref-enfermedades"><a href="https://www.camara.gov.co/enfermedades-huerfanas-2827/">Enfermedades huérfanas</a><span>Cámara · jul. 2020</span></li>
-              <li id="ref-radicacion"><a href="https://www.senado.gov.co/index.php/component/content/article/13-senadores/4736-senador-honorio-henriquez-y-bancada-del-centro-democratico-radican-dos-proyectos-de-ley-para-mejorar-sistema-de-salud-y-vinculacion-laboral-de-colaboradores-en-plataformas-digitales-bogota-23-de-agosto-de-2023-dos-importantes-iniciativas-para-el-pais-fueron-radicadas-por-el-senador-honorio-henriquez-con-apoyo-de-la-bancada-del-centro-democratico-las-cuales-buscan-fortalecer-y-mejorar-el-sistema-de?Itemid=101">Salud y plataformas digitales</a><span>Prensa Senado · 23 ago. 2023</span></li>
-              <li id="ref-jovenes"><a href="https://leyes.senado.gov.co/api/get_detalle_pdly.php?id=10022">Empleo juvenil (proyecto 099/2026)</a><span>Senado</span></li>
-              <li id="ref-gaceta"><a href="https://apicongresovisible.uniandes.edu.co/uploads/controlpolitico/102861/documentos/5/gaceta_1107.pdf">Gaceta 1107, p. 15 (PDF)</a><span>Congreso · 19 sep. 2022</span></li>
-            </ul>
-          </div>
-
-          <div class="grupo-fuentes" id="fuentes-contexto" data-buscar>
-            <h3>Prensa, academia y créditos</h3>
-            <ul>
-              <li id="ref-sabana"><a href="https://www.unisabana.edu.co/noticias/al-dia/quien-es-el-nuevo-presidente-del-senado">Perfil del egresado</a><span>U. de La Sabana · 2026</span></li>
-              <li id="ref-congreso-visible"><a href="https://congresovisible.uniandes.edu.co/congresistas/perfil/honorio-miguel-henriquez-pinedo/9537/">Perfil del congresista</a><span>Congreso Visible · Uniandes</span></li>
-              <li id="ref-prensa"><a href="https://www.lasillavacia.com/silla-nacional/este-es-honorio-henriquez-el-nuevo-presidente-del-senado/">Perfil presidencia del Senado</a><span>La Silla Vacía · jul. 2026</span></li>
-              <li id="ref-ungrd"><a href="https://www.lasillavacia.com/">Citación testimonial caso UNGRD</a><span>La Silla Vacía · jul. 2024</span></li>
-              <li id="ref-cuestion"><a href="https://cuestionpublica.com/">«Sabemos lo que hiciste»</a><span>Cuestión Pública</span></li>
-              <li id="ref-caracol"><a href="https://www.noticiascaracol.com/politica/quien-es-honorio-henriquez-el-nuevo-presidente-del-senado-esta-es-su-trayectoria-rg10">Trayectoria en el Ejecutivo</a><span>Noticias Caracol · jul. 2026</span></li>
-              <li id="ref-bomberos"><a href="https://www.elinformador.com.co/">Condecoración Bomberos Santa Marta</a><span>El Informador</span></li>
-              <li id="ref-wikipedia"><a href="https://es.wikipedia.org/">Reseña biográfica abierta</a><span>Wikipedia</span></li>
-              <li id="ref-web-oficial"><a href="https://honoriohenriquez.com/">Sitio oficial del senador</a><span>Fuente directa</span></li>
-              <li id="ref-partido"><a href="https://centrodemocratico.com/congresistas/congresista-honorio-miguel-henriquez-pinedo_34108">Balance legislativo (36 leyes)</a><span>Centro Democrático</span></li>
-            </ul>
-            <div class="creditos" id="creditos">
-              <p><strong>Imágenes:</strong> <a href="https://commons.wikimedia.org/wiki/File:Honorio_Henriquez.jpg">Retrato</a> (Senado, <a href="https://creativecommons.org/licenses/by/3.0/">CC BY 3.0</a>) · <a href="https://commons.wikimedia.org/wiki/File:Santa_Marta,_Colombia.jpg">Santa Marta</a> (TheWikiPie, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>) · <a href="https://commons.wikimedia.org/wiki/File:CAPITOLIO_NACIONAL_DE_COLOMBIA.JPG">Capitolio</a> (Photovlader, <a href="https://creativecommons.org/licenses/by-sa/3.0/">CC BY-SA 3.0</a>). Ilustraciones SVG originales.</p>
+        <section id="registros" class="capitulo" aria-labelledby="titulo-registros" data-capitulo data-registros>
+          <div class="cabecera-bloque cabecera-flex">
+            <div>
+              <h2 id="titulo-registros">Registros públicos y situación jurídica</h2>
+              <p class="subtitulo-corte">Consultas al <time datetime="2026-11-24">24 de noviembre de 2026</time> y fuentes abiertas. Se omiten cédula, IP y recibos.</p>
             </div>
           </div>
-        </div>
+
+          <div class="card-gloss card-registros">
+            <div class="barra-pildoras con-js" role="tablist" aria-label="Categorías de registros" hidden>
+              <button class="pildora-btn" type="button" role="tab" id="tab-salud" data-tab="salud" aria-selected="true" aria-controls="sistema-salud">Salud</button>
+              <button class="pildora-btn" type="button" role="tab" id="tab-bienes" data-tab="bienes" aria-selected="false" aria-controls="bienes-patrimonio">Bienes y rentas</button>
+              <button class="pildora-btn" type="button" role="tab" id="tab-transito" data-tab="transito" aria-selected="false" aria-controls="transito">Tránsito</button>
+              <button class="pildora-btn" type="button" role="tab" id="tab-antecedentes" data-tab="antecedentes" aria-selected="false" aria-controls="antecedentes">Antecedentes</button>
+              <button class="pildora-btn" type="button" role="tab" id="tab-judiciales" data-tab="judiciales" aria-selected="false" aria-controls="procesos-judiciales">Procesos (4)</button>
+              <button class="pildora-btn" type="button" role="tab" id="tab-todos" data-tab="todos" aria-selected="false">Ver todo</button>
+            </div>
+
+            <div class="panel-registro" id="sistema-salud" data-panel="salud" data-buscar>
+              <h3>Sistema de salud y clasificación socioeconómica</h3>
+              <dl class="lista-limpia lista-ancha">
+                <div><dt>Afiliación (ADRES)</dt><dd><strong>EPS Sanitas S.A.S.</strong> · Régimen contributivo · Cotizante <strong>activo</strong> desde el 22/10/1998. <a href="#ref-adres">ADRES</a></dd></div>
+                <div><dt>Sisbén / RUI</dt><dd>Grupo <strong>D21 — No pobre, no vulnerable</strong> (Santa Marta, Magdalena; fuente RSH). <a href="#ref-sisben">Sisbén / RUI</a></dd></div>
+                <div><dt>Estado de salud</dt><dd>Sin comunicados ni reportes clínicos públicos sobre su estado personal.</dd></div>
+              </dl>
+            </div>
+
+            <div class="panel-registro" id="bienes-patrimonio" data-panel="bienes" data-buscar>
+              <h3>Bienes, rentas y actividades comerciales</h3>
+              <dl class="lista-limpia lista-ancha">
+                <div><dt>Inmuebles (SNR)</dt><dd>La consulta de índices de oficinas de registro (24/11/2026) no arrojó matrículas inmobiliarias bajo su documento. <a href="#ref-snr">SNR</a></dd></div>
+                <div><dt>Ley 2013 de 2019</dt><dd>Obligado a reportar bienes, rentas y conflictos de interés en Función Pública. <em>Cuestión Pública</em> reseñó ingresos anuales cercanos a $452 millones como congresista y una compraventa de apartamento en Santa Marta (2010–2011). <a href="#ref-ley-2013">Función Pública</a> · <a href="#ref-cuestion">Cuestión Pública</a></dd></div>
+                <div><dt>Empresas y vehículos</dt><dd>Sin sociedades comerciales ni vehículos reportados en las fuentes consultadas (verificación directa en RUES y RUNT).</dd></div>
+              </dl>
+            </div>
+
+            <div class="panel-registro" id="transito" data-panel="transito" data-buscar>
+              <h3>Licencias de tránsito y multas</h3>
+              <dl class="lista-limpia lista-ancha">
+                <div><dt>Estado de cuenta (SIMIT)</dt><dd>Registra <strong>1 curso de educación vial</strong> en estado <strong>Aplicado</strong> (16/01/2017, CIA Santa Marta S.A.S., comparendo Secretaría del Atlántico), con certificado. <a href="#ref-simit">SIMIT</a></dd></div>
+                <div><dt>Licencia y multas vigentes</dt><dd>La captura consultada solo muestra el historial del curso aplicado; categorías y vigencia de licencia se verifican en el RUNT.</dd></div>
+              </dl>
+            </div>
+
+            <div class="panel-registro" id="antecedentes" data-panel="antecedentes" data-buscar>
+              <h3>Antecedentes y entes de control</h3>
+              <dl class="lista-limpia lista-ancha">
+                <div><dt>Disciplinarios, fiscales y penales</dt><dd>En fuentes abiertas no constan condenas penales, pliegos disciplinarios activos en Procuraduría ni fallos fiscales en Contraloría en su contra; los certificados individuales requieren consulta directa en cada portal. <a href="#ref-congreso-visible">Congreso Visible</a></dd></div>
+                <div><dt>Citación en Corte Suprema</dt><dd>Citado en julio de 2024 como <strong>testigo</strong> (junto con otros seis congresistas, a petición de la defensa de Iván Name) en el caso UNGRD; no corresponde a imputación en su contra. <a href="#ref-ungrd">La Silla Vacía</a></dd></div>
+              </dl>
+            </div>
+
+            <div class="panel-registro" id="procesos-judiciales" data-panel="judiciales" data-buscar>
+              <div class="cabecera-panel">
+                <h3>Procesos judiciales (Rama Judicial)</h3>
+                <div class="barra-pildoras con-js" data-filtro-judicial role="group" aria-label="Filtrar procesos por rol" hidden>
+                  <button class="pildora-btn" type="button" data-rol="todos" aria-pressed="true">Todos (4)</button>
+                  <button class="pildora-btn" type="button" data-rol="demandado" aria-pressed="false">Demandado (2)</button>
+                  <button class="pildora-btn" type="button" data-rol="accionante" aria-pressed="false">Accionante (2)</button>
+                </div>
+              </div>
+              <p id="estado-judicial" class="estado-filtro con-js" role="status" hidden>4 procesos visibles en consulta de Rama Judicial.</p>
+
+              <div class="lista-procesos">
+                <article class="proceso" data-rol="demandado">
+                  <div class="proceso-cabecera">
+                    <span class="radicado">25000233600020140014600</span>
+                    <span class="insignia">Demandado</span>
+                  </div>
+                  <p class="proceso-resumen"><strong>ESAP vs. Honorio Miguel Henríquez Pinedo</strong> · Tribunal Administrativo de Cundinamarca, Sección Tercera · 07/02/2014 (últ. act. 23/02/2015).</p>
+                  <details class="detalle-pill">
+                    <summary>Detalle del expediente</summary>
+                    <p>Acción de repetición reseñada por <em>Cuestión Pública</em> tras una condena contra la ESAP (~$355 millones) por la nulidad de una resolución que aceptó la renuncia de Danitza Amaya Gacha durante su dirección (2006–2012). <a href="#ref-cuestion">Cuestión Pública</a></p>
+                  </details>
+                </article>
+
+                <article class="proceso" data-rol="accionante">
+                  <div class="proceso-cabecera">
+                    <span class="radicado">47001408800620240008300</span>
+                    <span class="insignia insignia-accionante">Accionante</span>
+                  </div>
+                  <p class="proceso-resumen"><strong>Honorio Miguel Henríquez Pinedo vs. Carlos Eduardo Caicedo Omar</strong> · Juzgado 006 Penal Municipal Control de Garantías, Santa Marta · 18/03/2024 (últ. act. 16/06/2025).</p>
+                  <details class="detalle-pill">
+                    <summary>Detalle del expediente</summary>
+                    <p>Actuación promovida por Henríquez en calidad de demandante/accionante ante juzgado penal municipal de garantías en Santa Marta.</p>
+                  </details>
+                </article>
+
+                <article class="proceso" data-rol="accionante">
+                  <div class="proceso-cabecera">
+                    <span class="radicado">47001408800620240008301</span>
+                    <span class="insignia insignia-accionante">Accionante</span>
+                  </div>
+                  <p class="proceso-resumen"><strong>Honorio Miguel Henríquez Pinedo vs. Carlos Eduardo Caicedo Omar</strong> · Despacho 002 Juzgado Penal del Circuito de Conocimiento, Santa Marta · 12/04/2024 (últ. act. 03/07/2024).</p>
+                  <details class="detalle-pill">
+                    <summary>Detalle del expediente</summary>
+                    <p>Actuación en instancia penal de conocimiento en Santa Marta entre las mismas partes.</p>
+                  </details>
+                </article>
+
+                <article class="proceso" data-rol="demandado">
+                  <div class="proceso-cabecera">
+                    <span class="radicado">76001233300020260061200</span>
+                    <span class="insignia">Demandado</span>
+                  </div>
+                  <p class="proceso-resumen"><strong>Andrés Felipe Belalcázar Tenorio vs. Honorio Henríquez y otros</strong> · Tribunal Administrativo de Cali · 31/07/2026 (últ. act. 23/10/2026).</p>
+                  <details class="detalle-pill">
+                    <summary>Detalle del expediente</summary>
+                    <p>Demanda contencioso-administrativa contra Nicolás Barguil, Honorio Henríquez, Abelardo de la Espriella y Gustavo Petro, con intervención de Defensoría y Procuraduría.</p>
+                  </details>
+                </article>
+              </div>
+              <p class="nota-alcance">Fuente: <a href="#ref-rama">Rama Judicial</a>. En el corte superior aparece parcialmente el cierre de un registro previo sin radicado visible. Figurar en un proceso describe calidad procesal, no condena.</p>
+            </div>
+          </div>
+        </section>
+
+        <section id="fuentes" class="capitulo" aria-labelledby="titulo-fuentes" data-capitulo>
+          <div class="cabecera-bloque">
+            <h2 id="titulo-fuentes">Fuentes</h2>
+            <p class="subtitulo-corte">Proyecto académico independiente de Comunicación y Derecho · Actualizado el <time datetime="2026-11-25">25 de noviembre de 2026</time>.</p>
+          </div>
+          <div class="card-gloss">
+            <div class="fuentes-columnas">
+              <div class="grupo-fuentes" id="fuentes-institucionales" data-buscar>
+                <h3>Instituciones y registros</h3>
+                <ul>
+                  <li id="ref-eleccion"><a href="https://www.senado.gov.co/index.php/el-senado/noticias/7473-nueva-mesa">Mesa Directiva Senado 2026–2027</a><span>Senado · 20 jul. 2026</span></li>
+                  <li id="ref-perfil-senado"><a href="https://www.senado.gov.co/index.php/component/content/article/19-presidencia-del-senado/7475-quien-es-honorio-henriquez-el-nuevo-presidente-del-congreso">Perfil del presidente electo</a><span>Senado · 21 jul. 2026</span></li>
+                  <li id="ref-mesa-2022"><a href="https://www.senado.gov.co/index.php/el-senado/noticias/3884-elegida-nueva-mesa-directiva-del-senado-de-la-republica-2">Mesa directiva 2022–2023</a><span>Senado · jul. 2022</span></li>
+                  <li id="ref-mesa-2019"><a href="https://www.senado.gov.co/index.php/documentos/categoria-transparencia/rendicion-de-cuentas/informes-rendicion-de-cuentas-historico/informes-rendicion-de-cuentas/4272-informe-de-gestion-presidencia-2019-2020/file">Informe gestión 2019–2020 (PDF)</a><span>Senado</span></li>
+                  <li id="ref-sigep"><a href="https://www.funcionpublica.gov.co/dafpIndexerBHV/hvSigep/detallarHV/S21902-0925-4">Directorio SIGEP</a><span>Función Pública</span></li>
+                  <li id="ref-ley-2013"><a href="https://www.funcionpublica.gov.co/fdci/">Integridad Pública (Ley 2013)</a><span>Función Pública</span></li>
+                  <li id="ref-adres"><a href="https://www.adres.gov.co/">BDUA (consulta 24/11/2026)</a><span>ADRES</span></li>
+                  <li id="ref-sisben"><a href="https://www.sisben.gov.co/">Sisbén / RUI (consulta 24/11/2026)</a><span>DNP</span></li>
+                  <li id="ref-snr"><a href="https://www.supernotariado.gov.co/">Índices de registro (24/11/2026)</a><span>Supernotariado</span></li>
+                  <li id="ref-simit"><a href="https://www.fcm.org.co/simit/">Estado de cuenta SIMIT</a><span>Fed. Col. de Municipios</span></li>
+                  <li id="ref-rama"><a href="https://consultaprocesos.ramajudicial.gov.co/">Consulta de Procesos</a><span>Rama Judicial</span></li>
+                </ul>
+              </div>
+
+              <div class="grupo-fuentes" id="fuentes-leyes" data-buscar>
+                <h3>Expedientes legislativos</h3>
+                <ul>
+                  <li id="ref-jornada"><a href="https://www.camara.gov.co/jornada-laboral-2521/">Jornada laboral (212/2019 S)</a><span>Cámara de Representantes</span></li>
+                  <li id="ref-ley-2101"><a href="https://dapre.presidencia.gov.co/normativa/normativa/LEY%202101%20DEL%2015%20DE%20JULIO%20DE%202021.pdf">Ley 2101 de 2021 (PDF)</a><span>Dapre · 15 jul. 2021</span></li>
+                  <li id="ref-alimentos"><a href="https://www.camara.gov.co/perdida-y-desperdicio-de-alimentos-3482/">Desperdicio de alimentos (Ley 1990)</a><span>Cámara de Representantes</span></li>
+                  <li id="ref-enfermedades"><a href="https://www.camara.gov.co/enfermedades-huerfanas-2827/">Enfermedades huérfanas</a><span>Cámara · jul. 2020</span></li>
+                  <li id="ref-radicacion"><a href="https://www.senado.gov.co/index.php/component/content/article/13-senadores/4736-senador-honorio-henriquez-y-bancada-del-centro-democratico-radican-dos-proyectos-de-ley-para-mejorar-sistema-de-salud-y-vinculacion-laboral-de-colaboradores-en-plataformas-digitales-bogota-23-de-agosto-de-2023-dos-importantes-iniciativas-para-el-pais-fueron-radicadas-por-el-senador-honorio-henriquez-con-apoyo-de-la-bancada-del-centro-democratico-las-cuales-buscan-fortalecer-y-mejorar-el-sistema-de?Itemid=101">Salud y plataformas digitales</a><span>Prensa Senado · 23 ago. 2023</span></li>
+                  <li id="ref-jovenes"><a href="https://leyes.senado.gov.co/api/get_detalle_pdly.php?id=10022">Empleo juvenil (099/2026)</a><span>Senado</span></li>
+                  <li id="ref-gaceta"><a href="https://apicongresovisible.uniandes.edu.co/uploads/controlpolitico/102861/documentos/5/gaceta_1107.pdf">Gaceta 1107, p. 15 (PDF)</a><span>Congreso · 19 sep. 2022</span></li>
+                </ul>
+              </div>
+
+              <div class="grupo-fuentes" id="fuentes-contexto" data-buscar>
+                <h3>Prensa, academia y créditos</h3>
+                <ul>
+                  <li id="ref-sabana"><a href="https://www.unisabana.edu.co/noticias/al-dia/quien-es-el-nuevo-presidente-del-senado">Perfil del egresado</a><span>U. de La Sabana · 2026</span></li>
+                  <li id="ref-congreso-visible"><a href="https://congresovisible.uniandes.edu.co/congresistas/perfil/honorio-miguel-henriquez-pinedo/9537/">Perfil del congresista</a><span>Congreso Visible · Uniandes</span></li>
+                  <li id="ref-prensa"><a href="https://www.lasillavacia.com/silla-nacional/este-es-honorio-henriquez-el-nuevo-presidente-del-senado/">Perfil presidencia del Senado</a><span>La Silla Vacía · jul. 2026</span></li>
+                  <li id="ref-ungrd"><a href="https://www.lasillavacia.com/">Citación testimonial UNGRD</a><span>La Silla Vacía · jul. 2024</span></li>
+                  <li id="ref-cuestion"><a href="https://cuestionpublica.com/">«Sabemos lo que hiciste»</a><span>Cuestión Pública</span></li>
+                  <li id="ref-caracol"><a href="https://www.noticiascaracol.com/politica/quien-es-honorio-henriquez-el-nuevo-presidente-del-senado-esta-es-su-trayectoria-rg10">Trayectoria en el Ejecutivo</a><span>Noticias Caracol · jul. 2026</span></li>
+                  <li id="ref-bomberos"><a href="https://www.elinformador.com.co/">Condecoración Bomberos Santa Marta</a><span>El Informador</span></li>
+                  <li id="ref-wikipedia"><a href="https://es.wikipedia.org/">Reseña biográfica abierta</a><span>Wikipedia</span></li>
+                  <li id="ref-web-oficial"><a href="https://honoriohenriquez.com/">Sitio oficial del senador</a><span>Fuente directa</span></li>
+                  <li id="ref-partido"><a href="https://centrodemocratico.com/congresistas/congresista-honorio-miguel-henriquez-pinedo_34108">Balance legislativo (36 leyes)</a><span>Centro Democrático</span></li>
+                </ul>
+                <div class="creditos" id="creditos">
+                  <p><strong>Imágenes:</strong> <a href="https://commons.wikimedia.org/wiki/File:Honorio_Henriquez.jpg">Retrato</a> (Senado, <a href="https://creativecommons.org/licenses/by/3.0/">CC BY 3.0</a>) · <a href="https://commons.wikimedia.org/wiki/File:Santa_Marta,_Colombia.jpg">Santa Marta</a> (TheWikiPie, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>) · <a href="https://commons.wikimedia.org/wiki/File:CAPITOLIO_NACIONAL_DE_COLOMBIA.JPG">Capitolio</a> (Photovlader, <a href="https://creativecommons.org/licenses/by-sa/3.0/">CC BY-SA 3.0</a>). SVG originales.</p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </section>
       </div>
-    </section>
+    </div>
   </main>
 
   <footer class="pie">
     <div class="contenedor pie-grid">
-      <div><a class="marca" href="#inicio"><img src="assets/ilustraciones/marca.svg" alt="" width="36" height="36"><span>Perfiles <span class="marca-de">de</span> Colombia</span></a><p>Proyecto académico de Comunicación y Derecho</p></div>
+      <div><a class="marca" href="#inicio"><img src="assets/ilustraciones/marca.svg" alt="" width="34" height="34"><span>Perfiles <span class="marca-de">de</span> Colombia</span></a><p>Proyecto académico de Comunicación y Derecho</p></div>
       <a class="volver" href="#inicio">Subir</a>
     </div>
   </footer>
